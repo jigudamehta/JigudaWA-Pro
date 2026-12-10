@@ -1,0 +1,27 @@
+{
+  "name": "jigudawa-plus",
+  "productName": "JigudaWA+ Pro",
+  "version": "1.4.2",
+  "private": true,
+  "description": "Local-first WhatsApp campaign, auto-reply and reminder desktop app (Electron + Baileys).",
+  "main": "main.js",
+  "type": "commonjs",
+  "author": "JigudaWA+",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "electron .",
+    "helper": "node server.js",
+    "setup-runtime": "install-runtime.cmd",
+    "import-chatbot-wonder": "node import-chatbot-wonder.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.2",
+    "pino": "^9.5.0",
+    "node-ical": "^0.27.6",
+    "qrcode": "^1.5.4",
+    "xlsx": "^0.18.5"
+  }
+}
